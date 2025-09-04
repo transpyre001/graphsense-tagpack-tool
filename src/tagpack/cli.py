@@ -41,6 +41,8 @@ from tagpack.tagstore import InsertTagpackWorker, TagStore
 from tagpack.taxonomy import Taxonomy
 from tagpack.utils import strip_empty
 
+import utils.transport
+import utils.session
 init()
 
 CONFIG_FILE = "config.yaml"
